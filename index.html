@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Amazing Bridge</title>
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Unicons -->
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="nav">
+        <i class="uil uil-bars navOpenBtn"></i>
+        <a href="#" class="logo"><b>A.BRIDGE</b></a>
+        <ul class="nav-links">
+          <i class="uil uil-times navCloseBtn"></i>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="detail.html">Details</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Search -->
+        <i class="uil uil-search search-icon" id="searchIcon"></i>
+
+        <div class="search-box">
+          <i class="uil uil-search search-icon"></i>
+          <input type="text" placeholder="Search here..." />
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="background-section">
+      <div class="content">
+        <h1
+          style="font-family: Audiowide, sans-serif; color: black"
+          data-aos="fade-down"
+          data-aos-duration="1600">
+          AMAZING BRIDGES
+        </h1>
+        <p style="color: black" data-aos="fade-up" data-aos-duration="1600">
+          Your Bridge to New Horizons
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+      <div class="section-content">
+        <div class="about-image-wrapper">
+          <img
+            src="images/abouti.png"
+            alt="About"
+            class="about-image"
+            data-aos="fade-right"
+          />
+        </div>
+
+        <div class="about-details">
+          <h2 class="section-title" data-aos="fade-left">About Us</h2>
+
+          <p class="text" data-aos="fade-left">
+            We’re a team of engineers, architects, historians, and travel
+            enthusiasts united by a shared love for bridges.
+          </p>
+
+          <div class="social-link-list">
+            <a href="#" class="social-link">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#" class="social-link">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="social-link">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+      <h2 class="section-title" data-aos="fade-down">Testimonials</h2>
+      <div class="section-content">
+        <div class="slider-container swiper">
+          <div class="slider-wrapper">
+            <ul class="testimonials-list swiper-wrapper">
+              <li class="testimonial swiper-slide">
+                <img
+                  src="images/testimonail.webp"
+                  alt="User"
+                  class="user-image"
+                />
+                <h3 class="name">Sarah Johnson</h3>
+                <i class="feedback">
+                  "Amazing bridge collection and beautiful design!"
+                </i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img
+                  src="images/testimonail.webp"
+                  alt="User"
+                  class="user-image"
+                />
+                <h3 class="name">Sarah Johnson</h3>
+                <i class="feedback">
+                  "Amazing bridge collection and beautiful design!"
+                </i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img
+                  src="images/testimonail.webp"
+                  alt="User"
+                  class="user-image"
+                />
+                <h3 class="name">Sarah Johnson</h3>
+                <i class="feedback">
+                  "Amazing bridge collection and beautiful design!"
+                </i>
+              </li>
+            </ul>
+            <!-- Swiper Controls -->
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+      <h2 class="section-title">Gallery</h2>
+
+      <div class="section-content">
+        <ul class="gallery-list" data-aos="fade-up">
+          <li class="gallery-item">
+            <img
+              src="images/Brooklyn Bridge img.jpg"
+              alt="Brooklyn Bridge"
+              class="gallery-image"
+            />
+          </li>
+          <li class="gallery-item">
+            <img src="images/bridge 2.jpg" alt="Bridge" class="gallery-image" />
+          </li>
+          <li class="gallery-item">
+            <img
+              src="images/Millau Viaduct img 3.jpg"
+              alt="Millau Viaduct"
+              class="gallery-image"
+            />
+          </li>
+          <li class="gallery-item">
+            <img
+              src="images/Tower Bridge img 4.jpeg"
+              alt="Tower Bridge"
+              class="gallery-image"
+            />
+          </li>
+          <li class="gallery-item">
+            <img
+              src="images/Helix Bridge img 5.jpg"
+              alt="Helix Bridge"
+              class="gallery-image"
+            />
+        </li>
+          <li class="gallery-item">
+            <img
+              src="images/Charles Bridge img 6.jpg"
+              alt="Charles Bridge"
+              class="gallery-image"
+            />
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section class="contact-section" id="contact" data-aos="fade-up">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="section-content">
+        <ul class="contact-info-list">
+          <li class="contact-info">
+            <i class="fa-solid fa-location-crosshairs"></i>
+            <p>Aptech Garden</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-regular fa-envelope"></i>
+            <p>amazingbridge@aptechgdn.net</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-phone"></i>
+            <p>033444666777</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-regular fa-clock"></i>
+            <p>Mon - Fri: 9 AM - 5 PM</p>
+          </li>
+        </ul>
+        <!-- Contact Form -->
+        <form action="#" class="contact-form">
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="form-input"
+            required
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="form-input"
+            required
+          />
+        <textarea placeholder="Your Message" class="form-input" required>
+          </textarea>
+
+          <button type="submit" class="button submit-button">Submit</button>
+        </form>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer-section">
+      <div class="section-content">
+        <p class="copyright-text">Amazing Bridges</p>
+        <div class="social-link-list">
+          <a href="#" class="social-link">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- Scripts -->
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
